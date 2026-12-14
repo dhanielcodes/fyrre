@@ -288,6 +288,8 @@ const Home = ({ routerLink }) => {
         },
       });
     });
+    // Runs once on mount to set up the scroll animations.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
   const workVariants = {
     offscreen: {

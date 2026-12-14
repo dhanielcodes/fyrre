@@ -85,6 +85,8 @@ function App() {
         );
       });
     });
+    // Runs once on mount to play the intro animation.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   const navigate = useNavigate();
