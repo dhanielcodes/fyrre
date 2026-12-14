@@ -1,4 +1,3 @@
-import { useEffect, useState } from "react";
 import { insta2, twitter2, youtube2, wifi2, line } from "../images/index";
 
 const Navbar = ({ routerLink }) => {
